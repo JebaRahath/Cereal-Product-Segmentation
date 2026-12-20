@@ -1,0 +1,5 @@
+KMeans_Cluster,Calories,Protein (g),Fat,Sugars,Vitamins and Minerals,Count,Sample_Cereals
+0,92.9,2.71,0.35,3.16,20.16,31,"100%_Bran, All-Bran, All-Bran_with_Extra_Fiber, Bran_Chex"
+1,116.67,2.67,0.83,6.33,100.0,6,"Just_Right_Crunchy__Nuggets, Just_Right_Fruit_&_Nut, Product_19, Total_Corn_Flakes"
+2,111.74,1.74,0.87,11.74,25.0,23,"Apple_Cinnamon_Cheerios, Apple_Jacks, Cap'n'Crunch, Cocoa_Puffs"
+3,118.57,3.21,2.43,6.86,21.43,14,"100%_Natural_Bran, Almond_Delight, Basic_4, Cheerios"

@@ -1,0 +1,4 @@
+Algorithm,Clusters_Found,Noise_Points,Cluster_Sizes,Silhouette_Score,Outlier_Detection
+K-Means (K=4),4,0,"{0: 31, 1: 6, 2: 23, 3: 14}",0.3236,No (forces all points into clusters)
+"Hierarchical (Ward, K=4)",4,0,"{0: 18, 1: 21, 2: 6, 3: 29}",0.2898,No (can inspect high-level dendrogram branches)
+"DBSCAN (eps=1.50, min_samples=4)",2,12,"{-1: 12, 0: 58, 1: 4}",0.451,Yes (explicit label -1 for 12 unusual cereals)

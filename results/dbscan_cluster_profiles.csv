@@ -1,0 +1,4 @@
+DBSCAN_Cluster,Calories,Protein (g),Fat,Sugars,Vitamins and Minerals,Count,Sample_Cereals
+-1,97.5,3.67,1.25,4.92,29.17,12,"100%_Bran, 100%_Natural_Bran, All-Bran, All-Bran_with_Extra_Fiber"
+0,107.24,2.26,0.9,7.38,23.28,58,"Almond_Delight, Apple_Cinnamon_Cheerios, Apple_Jacks, Basic_4"
+1,105.0,2.5,0.75,3.75,100.0,4,"Just_Right_Crunchy__Nuggets, Product_19, Total_Corn_Flakes, Total_Whole_Grain"
