@@ -22,7 +22,6 @@ An end-to-end unsupervised machine learning project that segments **74 breakfast
 Cereal-Product-Segmentation/
 ├── dataset/
 │   └── cereal.csv                        # Original dataset (74 cereals, 7 columns)
-├── instructions/                         # Supplied problem statements & walkthrough PDFs
 ├── notebooks/
 │   └── cereal_segmentation.ipynb         # Complete, executed analysis notebook
 ├── results/                              # Exported CSV tables and cluster profiles
