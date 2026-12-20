@@ -6,7 +6,7 @@ An end-to-end unsupervised machine learning project that segments **74 breakfast
 
 ## Project Objectives
 
-1. Perform thorough exploratory data analysis (EDA) and preprocessing on `dataset/cereal.csv`, including investigating and handling the sentinel `-1` value in `Sugars`.
+1. Perform thorough exploratory data analysis (EDA) and preprocessing on `dataset/cereal.csv`, 
 2. Standardize nutritional features (`Calories`, `Protein (g)`, `Fat`, `Sugars`, `Vitamins and Minerals`) using `StandardScaler` while preserving `Cereal Name` and `Manufacturer` for cluster profiling.
 3. Implement and evaluate:
    - **K-Means Clustering** (initial $K=2$, Elbow & Silhouette analysis, final $K=4$ model).
